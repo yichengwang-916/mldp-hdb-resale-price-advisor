@@ -1,0 +1,76 @@
+MLDP Project Plan - Next Week
+20 Jul 2026 to 26 Jul 2026
+
+Goal:
+- Use the lesson-free week to complete the MLDP project code, model, Streamlit app, report, and review.
+
+Monday - Set up and confirm project
+- Confirm project topic: Smart HDB Resale Price Advisor.
+- Download and save the HDB resale dataset.
+- Read the project spec again and check all required deliverables.
+- Create project folders for data, notebook, app, model, images, and report.
+- Start the notebook with business understanding and dataset source.
+
+Tuesday - EDA and data cleaning
+- Load the dataset in the notebook.
+- Check rows, columns, data types, missing values, and duplicates.
+- Create basic charts for resale price, flat type, town, floor area, storey range, and lease.
+- Write short explanations for each important EDA finding.
+- Clean the data and prepare useful columns.
+
+Wednesday - Feature engineering and first models
+- Convert month into year and month number.
+- Convert storey range into average storey.
+- Convert remaining lease into numeric years.
+- Drop weak columns such as block if needed.
+- One-hot encode categorical columns.
+- Split the data into train and test sets.
+- Train baseline models such as Linear Regression and Decision Tree Regressor.
+
+Thursday - Compare and improve models
+- Train stronger models such as Random Forest Regressor and Gradient Boosting Regressor.
+- Compare models using MAE, RMSE, and R2.
+- Check which model performs best.
+- Use feature importance or model results to explain important factors.
+- Start writing model comparison and justification in the notebook.
+
+Friday - Tune and finalize model
+- Use RandomizedSearchCV on the best model.
+- Keep no more than 3 values for each hyperparameter.
+- Compare tuned model with baseline model.
+- Save the final trained model.
+- Review the notebook to make sure all outputs, charts, and explanations are clear.
+
+Saturday - Build Streamlit app and report
+- Build the Streamlit app for user input and price prediction.
+- Add decision-support output, such as estimated fair price and buyer advice.
+- Test the app with at least 3 different input cases.
+- Take 3 screenshots:
+  - Before any option is selected.
+  - After one prediction is shown.
+  - After another prediction with changed value.
+- Prepare the Word document report with dataset source, links, screenshots, and declaration.
+
+Sunday - Final review and submission check
+- Run the notebook from top to bottom and check there are no errors.
+- Run the Streamlit app and check prediction works.
+- Check code comments and explanations.
+- Check file names follow the required format.
+- Zip all required files together.
+- Open the zip file once to make sure it is not empty or corrupted.
+- Submit early if everything is ready.
+
+Review checklist:
+- Dataset has at least 200 rows.
+- Dataset source is clearly stated.
+- Target variable is resale_price.
+- Problem type is regression.
+- EDA includes charts and written interpretation.
+- Data cleaning and feature engineering are explained.
+- At least 2 models are compared.
+- Metrics include MAE, RMSE, and R2.
+- RandomizedSearchCV is used for tuning.
+- Final model choice is justified.
+- Streamlit app gives correct prediction output.
+- Word document includes required screenshots and links.
+

@@ -1,0 +1,14 @@
+{
+  "test_mae": 28824.93699577513,
+  "test_rmse": 42725.16446035991,
+  "test_r2": 0.9492391642210907,
+  "train_mae": 20802.417205886064,
+  "baseline_test_mae": 147196.74487916665,
+  "baseline_improvement_pct": 80.41740867337967,
+  "best_parameters": {
+    "n_estimators": 120,
+    "min_samples_leaf": 4,
+    "max_features": 0.7,
+    "max_depth": null
+  }
+}

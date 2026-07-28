@@ -1,0 +1,6 @@
+iteration,change,evidence,decision
+1,Median baseline,"Test MAE S$147,197",A learned model must improve this result.
+2,"Compared Linear Regression, Decision Tree, and Random Forest","Best untuned model: Random Forest; MAE S$32,744",Advance Random Forest for stability and nonlinear fit.
+3,"Added month, storey, lease, age, and town-flat-type features","Engineered-feature MAE change S$2,114",Retain transparent engineered features for deployment.
+4,RandomizedSearchCV across four hyperparameters,"Best CV MAE S$35,198","Refit selected settings: {'n_estimators': 120, 'min_samples_leaf': 4, 'max_features': 0.7, 'max_depth': None}"
+5,Final untouched test evaluation,"MAE S$28,825; RMSE S$42,725; R2 0.949",Save pipeline for Streamlit deployment.

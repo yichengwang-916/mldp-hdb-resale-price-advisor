@@ -12,6 +12,11 @@ estimate. It uses the official HDB resale transaction dataset from data.gov.sg.
 - Test R2: 0.949
 - MAE improvement over the median baseline: 80.4%
 
+## Live application
+
+- Streamlit: [Smart HDB Resale Price Advisor](https://fprudfat5sbwnhlvk6nwx6.streamlit.app/)
+- Source code: [GitHub repository](https://github.com/yichengwang-916/mldp-hdb-resale-price-advisor)
+
 ## Project files
 
 - `MLDP Program Codes Submission Template.ipynb`: completed and executed supplied template

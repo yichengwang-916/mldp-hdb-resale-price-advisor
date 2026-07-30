@@ -7,6 +7,12 @@ class StreamlitAppTests(unittest.TestCase):
     def test_blank_form_shows_user_facing_validation(self):
         app = AppTest.from_file("app.py").run(timeout=45)
         self.assertEqual(len(app.exception), 0)
+        self.assertTrue(
+            any(
+                "Leave it at 0 to skip the comparison" in item.value
+                for item in app.caption
+            )
+        )
         app.button[0].click().run(timeout=45)
         self.assertEqual(len(app.exception), 0)
         self.assertGreaterEqual(len(app.error), 1)
@@ -32,4 +38,3 @@ class StreamlitAppTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

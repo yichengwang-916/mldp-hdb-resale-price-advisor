@@ -151,10 +151,15 @@ with st.form("price_advisor_form"):
         )
     with second_row[2]:
         asking_price = st.number_input(
-            "Asking price (S$), optional",
+            "Seller's asking price (S$), optional",
             min_value=0,
             value=0,
             step=10_000,
+            help="The price requested by the seller. It is not used to calculate the model estimate.",
+        )
+        st.caption(
+            "Used only to compare the listing with the model estimate. "
+            "Leave it at 0 to skip the comparison."
         )
 
     with st.expander("Transaction date"):

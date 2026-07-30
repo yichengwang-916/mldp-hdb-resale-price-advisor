@@ -45,8 +45,12 @@ untuned Random Forest instead of claiming that tuning helped when it did not.
 - `artifacts/model_metrics.json`: final held-out test metrics
 - `artifacts/model_comparison.csv`: validation results for every candidate model
 - `artifacts/development_log.csv`: chronological experiment evidence and decisions
-- `figures/`: EDA and model-evaluation figures
 - `Wang Yicheng_2502677D.docx`: submission evidence document
+
+The final LMS ZIP also includes the small supporting files required to run the
+notebook and Streamlit app. Separate figure PNGs are excluded because the
+figures are already embedded in the executed notebook and Word report. Test
+files remain in the GitHub repository but are not required submission files.
 
 ## Run in VS Code
 

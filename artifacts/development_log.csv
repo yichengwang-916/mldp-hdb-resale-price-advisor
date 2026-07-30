@@ -1,6 +1,10 @@
 iteration,change,evidence,decision
-1,Median baseline,"Test MAE S$147,197",A learned model must improve this result.
-2,"Compared Linear Regression, Decision Tree, and Random Forest","Best untuned model: Random Forest; MAE S$32,744",Advance Random Forest for stability and nonlinear fit.
-3,"Added month, storey, lease, age, and town-flat-type features","Engineered-feature MAE change S$2,114",Retain transparent engineered features for deployment.
-4,RandomizedSearchCV across four hyperparameters,"Best CV MAE S$35,198","Refit selected settings: {'n_estimators': 120, 'min_samples_leaf': 4, 'max_features': 0.7, 'max_depth': None}"
-5,Final untouched test evaluation,"MAE S$28,825; RMSE S$42,725; R2 0.949",Save pipeline for Streamlit deployment.
+1,Median baseline,"Validation MAE S$147,043",A learned model must improve this result.
+2,Linear Regression,"Validation MAE S$52,580",Keep as the interpretable linear benchmark.
+3,Decision Tree,"Validation MAE S$40,080; gap S$38,798",Do not select the single tree if the gap shows overfitting.
+4,Random Forest,"Validation MAE S$30,889",Keep as a stable nonlinear ensemble candidate.
+5,Gradient Boosting,"Validation MAE S$49,880",Compare with Random Forest using the same rows and metrics.
+6,Candidate model comparison,"Best untuned: Random Forest; validation MAE S$30,889",Advance Random Forest based on measured performance and deployment needs.
+7,"Added month, storey, lease, age, and town-flat-type features","Validation MAE reduction S$2,355",Retain transparent engineered features for deployment.
+8,RandomizedSearchCV across four hyperparameters,"Best CV MAE S$36,345; validation change S$1,131","Keep the untuned 100-tree forest because the sampled tuning result increased validation MAE by S$1,131."
+9,Final untouched test evaluation,"MAE S$27,616; RMSE S$40,684; R2 0.954",Save pipeline for Streamlit deployment.

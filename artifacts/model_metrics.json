@@ -1,14 +1,14 @@
 {
-  "test_mae": 28824.93699577513,
-  "test_rmse": 42725.16446035991,
-  "test_r2": 0.9492391642210907,
-  "train_mae": 20802.417205886064,
+  "test_mae": 27616.33280386099,
+  "test_rmse": 40683.8151325654,
+  "test_r2": 0.9539738527714721,
+  "train_mae": 10382.534468817026,
   "baseline_test_mae": 147196.74487916665,
-  "baseline_improvement_pct": 80.41740867337967,
+  "baseline_improvement_pct": 81.23848946080217,
   "best_parameters": {
-    "n_estimators": 120,
-    "min_samples_leaf": 4,
-    "max_features": 0.7,
-    "max_depth": null
+    "n_estimators": 100,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "max_features": 1.0
   }
 }
